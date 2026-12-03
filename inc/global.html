@@ -3,4 +3,8 @@
 <!--# 	set var="langtext" value="<nobr><a href=\"/ru\">RU</a>, <a href=\"/en\">EN</a></nobr>" -->
 <!--# 	set var="apocalipsis" value="proishodit" -->
 <!--# 	set var="mincontext" value="no" -->
-<!--# set var="loyal" value="YES" -->
+<!--# if expr="$allowed_all = yes" -->
+<!--# 	set var="loyal" value="YES" -->
+<!--# else -->
+<!--# 	set var="loyal" value="NO" -->
+<!--# endif -->
